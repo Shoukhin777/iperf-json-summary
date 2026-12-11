@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "name": "iperf-json-summary",
+  "title": "Iperf Json Summary",
+  "summary": "Turn iperf3 speed-test JSON into compact throughput, retransmission and UDP statistics without publishing connection identifiers.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.9+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python3 summary.py report.json",
+    "inputs": "Authorized iperf3 JSON report",
+    "outputs": "Numeric TCP/UDP summary metrics",
+    "documentation": "README.md",
+    "limitations": "Does not run tests; bidirectional and nonstandard reports have limited support."
+  },
+  "source_files": [
+    "summary.py"
+  ],
+  "test_files": [
+    "test_summary.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "benchmark",
+    "iperf3",
+    "json",
+    "network-monitoring",
+    "network-performance",
+    "networking",
+    "privacy",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Benchmark",
+    "#Iperf3",
+    "#Json",
+    "#NetworkMonitoring",
+    "#NetworkPerformance",
+    "#Networking",
+    "#Privacy",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Turn iperf3 speed-test JSON into compact throughput, retransmission and UDP statistics without publishing connection identifiers. Inputs: Authorized iperf3 JSON report. Outputs: Numeric TCP/UDP summary metrics. Limits: Does not run tests; bidirectional and nonstandard reports have limited support.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}

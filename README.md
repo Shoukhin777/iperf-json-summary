@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Turn iperf3 speed-test JSON into compact throughput, retransmission and UDP statistics without publishing connection identifiers.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.9+ |
+| Input | Authorized iperf3 JSON report |
+| Output | Numeric TCP/UDP summary metrics |
+| Limits | Does not run tests; bidirectional and nonstandard reports have limited support. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python3 summary.py report.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Benchmark #Iperf3 #Json #NetworkMonitoring #NetworkPerformance #Networking #Privacy #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 A dependency-free Python utility that extracts throughput, retransmission and UDP statistics from iperf3 JSON. The output contains only allowlisted numeric metrics; host addresses, connection identifiers and raw report metadata are excluded. It does not run network tests or send data to external services.
 
 ## Usage

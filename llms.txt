@@ -1,0 +1,28 @@
+# Iperf Json Summary
+
+> Turn iperf3 speed-test JSON into compact throughput, retransmission and UDP statistics without publishing connection identifiers.
+
+Created and owned by Shoukhin. MIT License. Python 3.9+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [summary.py](summary.py): Implementation.
+
+## Tests
+- [test_summary.py](test_summary.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Authorized iperf3 JSON report
+- Outputs: Numeric TCP/UDP summary metrics
+- Example: `python3 summary.py report.json`
+- Limitations: Does not run tests; bidirectional and nonstandard reports have limited support.
+- Topics: benchmark, iperf3, json, network-monitoring, network-performance, networking, privacy, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
